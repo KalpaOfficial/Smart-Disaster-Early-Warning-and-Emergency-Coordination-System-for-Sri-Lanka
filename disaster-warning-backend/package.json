@@ -4,9 +4,9 @@
   "description": "Backend services for Smart Disaster Early-Warning and Emergency Coordination System",
   "main": "src/app.ts",
   "scripts": {
-    "build": "tsc",
-    "start": "ts-node src/app.ts",
-    "dev": "ts-node src/app.ts",
+    "build": "node init && tsc",
+    "start": "node init && ts-node src/app.ts",
+    "dev": "node init && ts-node src/app.ts",
     "test": "jest --detectOpenHandles --forceExit",
     "test:coverage": "jest --coverage --detectOpenHandles --forceExit"
   },
